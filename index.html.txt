@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Madawaki's Cloud - Computer Training Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Arial, sans-serif}
+    :root{
+      --green:#16a34a;
+      --green-dark:#15803d;
+      --gray:#6b7280;
+      --gray-light:#f3f4f6;
+      --white:#ffffff;
+    }
+    header{background:var(--green);color:var(--white);padding:15px 20px;position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;z-index:10}
+    .logo-area{display:flex;align-items:center;gap:12px}
+    .logo-area img{width:50px;height:50px;border-radius:50%;border:2px solid var(--white);object-fit:cover;background:var(--white)}
+    .logo-area h1{font-size:22px;letter-spacing:1px}
+    nav a{color:var(--white);margin:0 10px;text-decoration:none;font-weight:500}
+    nav a:hover{border-bottom:2px solid var(--white)}
+    .hero{background:linear-gradient(135deg, var(--green) 0%, var(--gray) 100%);color:var(--white);padding:100px 20px;text-align:center}
+    .hero h2{font-size:38px;margin-bottom:15px}
+    .hero p{font-size:18px;margin-bottom:20px}
+    .btn{background:var(--white);color:var(--green);padding:14px 30px;border:none;border-radius:8px;cursor:pointer;font-size:16px;font-weight:bold;text-decoration:none;display:inline-block}
+    section{padding:60px 20px;max-width:1000px;margin:auto}
+    section h2{text-align:center;color:var(--green);margin-bottom:30px;font-size:30px}
+    #about{background:var(--gray-light)}
+    #about p{text-align:center;color:var(--gray);font-size:17px;line-height:1.7;max-width:800px;margin:auto}
+    .courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--white);border-top:4px solid var(--green);padding:20px;border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,0.08)}
+    .card h3{color:var(--green);margin-bottom:8px}
+    #register{background:var(--gray-light)}
+    .form-box{background:var(--white);max-width:600px;margin:auto;padding:35px;border-radius:12px;border-top:5px solid var(--green)}
+    .form-group{margin-bottom:18px}
+    .form-group label{display:block;color:var(--gray);font-weight:600;margin-bottom:6px}
+    .form-group input, .form-group select{
+      width:100%;padding:12px;border:1px solid #d1d5db;border-radius:8px;font-size:15px
+    }
+    .submit-btn{width:100%;background:var(--green);color:var(--white);padding:14px;border:none;border-radius:8px;font-size:17px;font-weight:bold;cursor:pointer}
+    .submit-btn:hover{background:var(--green-dark)}
+    #contact p{text-align:center;color:var(--gray);font-size:17px}
+    footer{background:var(--gray);color:var(--white);text-align:center;padding:20px;margin-top:40px}
+    .success-msg{display:none;background:#d1fae5;color:var(--green-dark);padding:12px;border-radius:8px;margin-bottom:15px;text-align:center;font-weight:600}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-area">
+      <img src="IMG _0060.jpeg" alt="Madawaki's Cloud Logo">
+      <h1>MADAWAKI'S CLOUD</h1>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#register">Apply</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Learn Digital Skills With Us</h2>
+    <p>Computer Training Center - Physical & Online Classes in Katsina</p>
+    <a href="#register" class="btn">Register Now</a>
+  </div>
+
+  <section id="about">
+    <h2>About Madawaki's Cloud</h2>
+    <p>
+      Madawaki's Cloud is a modern computer training center in Katsina focused on practical skills. 
+      We train students for jobs, business, and freelancing with hands-on projects.
+    </p>
+  </section>
+
+  <section id="courses">
+    <h2>Courses We Offer</h2>
+    <div class="courses">
+      <div class="card"><h3>Computer Basics & MS Office</h3><p>Word, Excel, PowerPoint for beginners</p></div>
+      <div class="card"><h3>Web Design</h3><p>HTML, CSS, JavaScript - Build real websites</p></div>
+      <div class="card"><h3>Graphics Design</h3><p>CorelDraw, Photoshop, Branding & Flyers</p></div>
+      <div class="card"><h3>Programming</h3><p>Python and Web Development</p></div>
+      <div class="card"><h3>Digital Marketing</h3><p>Social media, Ads, Online business</p></div>
+      <div class="card"><h3>Data Analysis</h3><p>Excel, Google Sheets for jobs</p></div>
+    </div>
+  </section>
+
+  <section id="register">
+    <h2>Student Registration Form</h2>
+    <div class="form-box">
+      <div class="success-msg" id="successMsg">✅ Application Sent! We will message you on WhatsApp.</div>
+      <form id="registrationForm">
+        <div class="form-group"><label>Full Name</label><input type="text" id="fullname" required></div>
+        <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" id="phone" required></div>
+        <div class="form-group"><label>Email</label><input type="email" id="email" required></div>
+        <div class="form-group">
+          <label>Course</label>
+          <select id="course" required>
+            <option value="">-- Select Course --</option>
+            <option>Computer Basics & MS Office</option><option>Web Design</option>
+            <option>Graphics Design</option><option>Programming</option>
+            <option>Digital Marketing</option><option>Data Analysis</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mode</label>
+          <select id="mode" required>
+            <option value="">-- Select --</option><option>Physical Class</option><option>Online Class</option>
+          </select>
+        </div>
+        <button type="submit" class="submit-btn">Submit Application to WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Kebbi, Nigeria<br>📞 07037744163<br>📧 info@madawakiscloud.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Madawaki's Cloud. All Rights Reserved.</p>
+  </footer>
+
+<script>
+  document.getElementById('registrationForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    let name = document.getElementById('fullname').value;
+    let phone = document.getElementById('phone').value;
+    let email = document.getElementById('email').value;
+    let course = document.getElementById('course').value;
+    let mode = document.getElementById('mode').value;
+    
+    let message = `NEW REGISTRATION - MADAWAKI'S CLOUD%0A%0A` +
+                  `Name: ${name}%0A` +
+                  `Phone: ${phone}%0A` +
+                  `Email: ${email}%0A` +
+                  `Course: ${course}%0A` +
+                  `Mode: ${mode}`;
+    
+    let whatsappURL = `https://wa.me/2347037744163?text=${message}`;
+    window.open(whatsappURL, '_blank');
+    
+    document.getElementById('successMsg').style.display = 'block';
+    this.reset();
+    setTimeout(()=>{document.getElementById('successMsg').style.display='none'}, 4000);
+  });
+</script>
+</body>
+</html>
